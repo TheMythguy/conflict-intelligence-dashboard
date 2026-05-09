@@ -1,0 +1,67 @@
+{
+  "other": {
+    "incoming_conflict": 0,
+    "outgoing_conflict": 23,
+    "betweenness": 0.0
+  },
+  "white": {
+    "incoming_conflict": 65,
+    "outgoing_conflict": 11,
+    "betweenness": 0.189
+  },
+  "black": {
+    "incoming_conflict": 16,
+    "outgoing_conflict": 31,
+    "betweenness": 0.057
+  },
+  "women": {
+    "incoming_conflict": 0,
+    "outgoing_conflict": 15,
+    "betweenness": 0.0
+  },
+  "gay": {
+    "incoming_conflict": 12,
+    "outgoing_conflict": 4,
+    "betweenness": 0.083
+  },
+  "lesbian": {
+    "incoming_conflict": 0,
+    "outgoing_conflict": 1,
+    "betweenness": 0.0
+  },
+  "immigrant": {
+    "incoming_conflict": 5,
+    "outgoing_conflict": 6,
+    "betweenness": 0.016
+  },
+  "men": {
+    "incoming_conflict": 0,
+    "outgoing_conflict": 5,
+    "betweenness": 0.0
+  },
+  "jewish": {
+    "incoming_conflict": 2,
+    "outgoing_conflict": 5,
+    "betweenness": 0.0
+  },
+  "muslim": {
+    "incoming_conflict": 10,
+    "outgoing_conflict": 10,
+    "betweenness": 0.162
+  },
+  "christian": {
+    "incoming_conflict": 2,
+    "outgoing_conflict": 1,
+    "betweenness": 0.0
+  },
+  "asian": {
+    "incoming_conflict": 0,
+    "outgoing_conflict": 2,
+    "betweenness": 0.0
+  },
+  "hindu": {
+    "incoming_conflict": 2,
+    "outgoing_conflict": 0,
+    "betweenness": 0.0
+  }
+}
